@@ -1,4 +1,16 @@
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 .DS_Store
+
+# Temporary / cache files
+*.tmp
+*.temp
+*.log
+~$*
+
+# Python & local showcase
 __pycache__/
 *.pyc
 showcase_splatting_avatar.html
