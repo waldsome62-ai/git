@@ -8,10 +8,10 @@
 
 | 维度 | 统计 |
 | :--- | :--- |
-| **收录总数** | **89 篇**（100% arXiv 原始元数据校验通过） |
-| **年份覆盖** | 2023 年：**17 篇** / 2024 年：**25 篇** / 2025 年：**26 篇** / 2026 年：**21 篇** |
-| **⭐ 核心里程碑** | **35 篇** |
-| **附带代码/项目页** | **66 篇** |
+| **收录总数** | **121 篇**（100% arXiv 原始元数据校验通过） |
+| **年份覆盖** | 2023 年：**21 篇** / 2024 年：**37 篇** / 2025 年：**38 篇** / 2026 年：**25 篇** |
+| **⭐ 核心里程碑** | **56 篇** |
+| **附带代码/项目页** | **83 篇** |
 | **结构化导出格式** | [papers.json](./data/papers.json) / [papers.csv](./data/papers.csv)（Excel/Numbers 直开） / [papers.bib](./data/papers.bib)（Zotero/LaTeX 直导） |
 
 ## 专题导航
@@ -23,7 +23,9 @@
 | 03 | [03_人体Mesh几何提取与表面重建.md](./topics/03_人体Mesh几何提取与表面重建.md) | 10 | 人体显式 Mesh 提取、SDF-GS 混合几何、2DGS 贴合人体表面与 HMR 闭环精化 |
 | 04 | [04_头部与面部Mesh绑定3DGS.md](./topics/04_头部与面部Mesh绑定3DGS.md) | 20 | FLAME/3DMM 三角网格与 UV 空间嵌入头部化身（GaussianAvatars、FlashAvatar、MeGA、TeGA、STAvatar 等） |
 | 05 | [05_网格驱动形变_服装与物理编辑.md](./topics/05_网格驱动形变_服装与物理编辑.md) | 19 | 网格/笼状驱动形变、分层外壳、服装拓扑重建、布料物理仿真与手部建模（GaMeS、Frosting、PhysAvatar、ReWeaver、CloDS 等） |
+| 06 | [06_稀疏多视角_快速可驱动数字人.md](./topics/06_稀疏多视角_快速可驱动数字人.md) | 32 | **3–4 机位稀疏环绕 × 速度快 × 可驱动专项补充**：GHG、GPS-Gaussian+、DoubleUnproj-GS、TaoAvatar、LHM/LHM++、Human101、iHuman、HeadGAP、FastAvatar 等 |
 | 综述 | [SURVEY_SYNTHESIS.md](./SURVEY_SYNTHESIS.md) | — | **Gemini 跨专题技术综述**：6 大 3DGS×Mesh 范式横向对比、2023–2026 演进脉络与开放挑战 |
+| 选型 | [notes/3-4机位_快速可驱动数字人_论文筛选与方案选型.md](./notes/3-4机位_快速可驱动数字人_论文筛选与方案选型.md) | — | **3–4 台环绕相机 × 快速可驱动交互数字人**专项筛选清单与 2 套端到端工程架构推荐 |
 
 ## 技术脉络全景
 

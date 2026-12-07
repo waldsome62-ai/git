@@ -13,4 +13,4 @@ Desktop.ini
 # Python & local showcase
 __pycache__/
 *.pyc
-showcase_splatting_avatar.html
+showcase_*.html
